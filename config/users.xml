@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<clickhouse>
+    <users>
+        <admin>
+            <password>StrongAdmin123!</password>
+            <networks><ip>::/0</ip></networks>
+        </admin>
+        <user>
+            <password>user123</password>
+            <networks><ip>::/0</ip></networks>
+        </user>
+    </users>
+</clickhouse>
